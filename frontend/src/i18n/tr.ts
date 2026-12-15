@@ -1,0 +1,151 @@
+import type { Dictionary } from './types'
+
+export const tr: Dictionary = {
+  meta: {
+    title: 'Mohammad Elham Mossini · Yazılım Mühendisi & AI Agent Geliştirici',
+    description:
+      "OSTİM Teknik Üniversitesi yazılım mühendisliği öğrencisi ve PlusClouds'ta AI Agent geliştirme stajyeri. Bilvera Software'in kurucusu. AI agent'lar, akıllı sistemler ve modern web uygulamaları geliştiriyorum.",
+  },
+  nav: {
+    about: 'Hakkımda',
+    experience: 'Yolculuğum',
+    work: 'Projeler',
+    stack: 'Teknolojiler',
+    contact: 'İletişim',
+    menu: 'Menüyü aç',
+    close: 'Menüyü kapat',
+    switchTo: "Dili İngilizce'ye çevir",
+    skip: 'İçeriğe geç',
+  },
+  hero: {
+    eyebrow: 'Yazılım Mühendisliği Öğrencisi · AI Agent Geliştirici',
+    titleLines: ['Akıllı dijital', 'deneyimler', 'inşa ediyorum.'],
+    accentLine: 0,
+    subtitle:
+      "AI agent'lar, akıllı sistemler ve modern web uygulamalarına odaklanan bir yazılım mühendisiyim.",
+    role: 'AI Agent Geliştirme Stajyeri, PlusClouds',
+    location: 'Ankara, Türkiye',
+    ctaWork: 'Projelerimi keşfet',
+    ctaContact: 'İletişime geç',
+    scroll: 'Kaydır',
+    hello: 'Merhaba, ben',
+    status: 'Yeni projelere açığım',
+  },
+  about: {
+    label: 'Hakkımda',
+    lead: 'Fikirleri, gerçekten işe yarayan',
+    leadAccent: 'akıllı ürünlere dönüştürüyorum.',
+    paragraphs: [
+      "OSTİM Teknik Üniversitesi'nde yazılım mühendisliği okuyorum. Beni en çok heyecanlandıran şey, kâğıt üzerindeki bir fikrin insanların her gün kullandığı bir ürüne dönüştüğü an.",
+      "Şu anda PlusClouds'ta AI Agent geliştirme stajyeri olarak çalışıyorum. Büyük dil modellerini gerçek iş akışlarına bağlıyor, araç kullanabilen agent'lar tasarlıyor ve farklı modellerle deneyler yapıyorum.",
+      "Ayrıca kendi yazılım şirketim Bilvera Software'in kurucusuyum. İşletmelere yazılım çözümleri ve web geliştirme hizmeti sunuyoruz.",
+      'Yapay zekâyı bir gösteri unsuru olarak değil, sağlam bir yazılım mimarisinin parçası olarak görüyorum: ölçeklenebilir, anlaşılır ve uzun ömürlü SaaS ürünleri.',
+    ],
+    languagesLabel: 'Diller',
+    languages: ['Farsça', 'Türkçe', 'İngilizce', 'Peştuca'],
+    facts: [
+      { k: 'Şu anda', v: 'AI Agent Geliştirme Stajyeri, PlusClouds' },
+      { k: 'Eğitim', v: 'OSTİM Teknik Üniversitesi, Yazılım Mühendisliği' },
+      { k: 'Odak', v: "AI agent'lar, full-stack geliştirme, yazılım mimarisi, SaaS" },
+      { k: 'Girişim', v: 'Bilvera Software, kurucu' },
+    ],
+  },
+  experience: {
+    label: 'Yolculuğum',
+    title: 'Üniversiteden gerçek ürünlere uzanan bir yol.',
+    current: 'Şu anda',
+    ongoing: 'Devam ediyor',
+    types: { education: 'Eğitim', work: 'Deneyim', company: 'Girişim', project: 'Proje' },
+    journey: [
+      {
+        type: 'education',
+        period: '20XX – Devam ediyor',
+        title: 'Yazılım Mühendisliği',
+        org: 'OSTİM Teknik Üniversitesi',
+        body: 'Yazılım mühendisliği okuyorum. Derslerin yanında öğrendiklerimi kendi projelerimde hemen uygulamaya koyuyorum.',
+      },
+      {
+        type: 'project',
+        period: '20XX',
+        title: 'ExamGuard AI',
+        org: 'Yapay zekâ destekli sınav gözetimi',
+        body: 'Çevrim içi sınavlarda şüpheli davranışları gerçek zamanlı tespit eden ve gözetmenlere açıklanabilir uyarılar sunan bir platform.',
+      },
+      {
+        type: 'project',
+        period: '20XX',
+        title: 'AI Task Agent',
+        org: 'LLM tabanlı görev asistanı',
+        body: 'Doğal dille verilen istekleri anlayan, görevleri oluşturup önceliklendiren ve tool calling ile gerçek araçları kullanan bir asistan.',
+      },
+      {
+        type: 'company',
+        period: '20XX – Devam ediyor',
+        title: 'Kurucu',
+        org: 'Bilvera Software',
+        body: 'Kendi yazılım şirketim. Bilvera Software ile işletmelere yazılım çözümleri ve web geliştirme hizmeti sunuyoruz.',
+      },
+      {
+        type: 'work',
+        period: 'Devam ediyor',
+        title: 'AI Agent Geliştirme Stajyeri',
+        org: 'PlusClouds',
+        body: "Dil modellerini, harici servisleri ve otomasyonu bir araya getiren agent'lar geliştiriyorum. Amacım, tekrar eden işleri kendi başına yürütebilen güvenilir sistemler kurmak.",
+      },
+    ],
+    focusTitle: 'Odaklandığım konular',
+    focus: [
+      { title: 'AI agent geliştirme', body: "Görevi planlayan, araç çağıran ve sonucu doğrulayan agent'lar tasarlamak." },
+      { title: 'LLM entegrasyonları', body: 'Büyük dil modellerini ürünlere ve iç süreçlere güvenli biçimde bağlamak.' },
+      { title: 'API entegrasyonları', body: 'Agent’ların harici servislerle konuşabilmesi için sağlam API katmanları kurmak.' },
+      { title: 'Model deneyleri', body: 'Farklı modelleri ve prompt stratejilerini kalite, hız ve maliyet açısından karşılaştırmak.' },
+      { title: 'Otomasyon ve akıllı iş akışları', body: 'Elle yapılan tekrar eden işleri uçtan uca otomatik akışlara dönüştürmek.' },
+    ],
+  },
+  work: {
+    label: 'Seçili projeler',
+    title: 'Üzerinde çalıştığım işler',
+    hint: 'Keşfetmek için kaydırmaya devam et',
+    github: 'GitHub',
+    demo: 'Canlı demo',
+    more: 'Daha fazlası yolda.',
+    moreBody: 'Yeni projeler yakında burada olacak. O zamana kadar GitHub’a göz atabilirsin.',
+    items: {
+      examguard: {
+        name: 'ExamGuard AI',
+        kind: 'Yapay zekâ destekli sınav gözetimi',
+        description:
+          'Çevrim içi sınavlarda şüpheli davranışları gerçek zamanlı tespit eden, gözetmenlere net ve açıklanabilir uyarılar sunan bir sınav izleme platformu.',
+      },
+      taskagent: {
+        name: 'AI Task Agent',
+        kind: 'LLM tabanlı görev asistanı',
+        description:
+          'Doğal dille verilen istekleri anlayan; görev oluşturan, önceliklendiren ve güncelleyen, bunu yaparken tool calling ile gerçek araçları kullanan bir yapay zekâ asistanı.',
+      },
+    },
+  },
+  stack: {
+    label: 'Teknolojiler',
+    title: 'Her gün kullandığım araçlar',
+    groups: {
+      languages: 'Programlama dilleri',
+      frontend: 'Frontend geliştirme',
+      backend: 'Backend geliştirme',
+      ai: 'Yapay zekâ ve makine öğrenmesi',
+      tools: 'Araçlar ve altyapı',
+    },
+  },
+  contact: {
+    label: 'İletişim',
+    titleA: 'Aklında bir fikir mi var?',
+    titleB: 'Birlikte anlamlı bir şey inşa edelim.',
+    body: 'Staj, iş birliği ya da sadece bir fikir üzerine sohbet etmek için yazabilirsin. Genellikle bir iki gün içinde dönüş yapıyorum.',
+    cta: 'Bana yaz',
+    copy: 'E-postayı kopyala',
+    copied: 'Kopyalandı',
+    email: 'E-posta',
+    footer: 'Tüm hakları saklıdır.',
+    top: 'Başa dön',
+  },
+}

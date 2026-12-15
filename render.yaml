@@ -1,0 +1,23 @@
+# Render Blueprint: API + admin panel (Docker). The site itself goes on Vercel (frontend/vercel.json).
+# Database: a free PostgreSQL on Neon (neon.tech). Render's free Postgres is deleted after 30 days.
+# In the Render dashboard fill in: DATABASE_URL, ADMIN_PASSWORD, CORS_ORIGINS.
+services:
+  - type: web
+    name: mossini-api
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL        # Neon connection string: postgresql://...?sslmode=require
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ADMIN_USERNAME
+        value: admin
+      - key: ADMIN_PASSWORD      # strong password, used to create the first admin account
+        sync: false
+      - key: CORS_ORIGINS        # your site, e.g. https://elhammossini.com,https://mossini.vercel.app
+        sync: false
+      - key: COOKIE_SECURE
+        value: "true"

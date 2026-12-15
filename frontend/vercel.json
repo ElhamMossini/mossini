@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/admin", "destination": "/admin/", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://mossini-api.onrender.com/api/:path*" },
+    { "source": "/admin/:path*", "destination": "https://mossini-api.onrender.com/admin/:path*" }
+  ]
+}

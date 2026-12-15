@@ -1,0 +1,470 @@
+{
+  "site": {
+    "name": "Mohammad Elham Mossini",
+    "shortName": "Elham Mossini",
+    "email": "hello@example.com",
+    "github": "https://github.com/your-username",
+    "linkedin": "https://www.linkedin.com/in/your-username"
+  },
+  "projects": [
+    {
+      "id": "examguard",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "FastAPI",
+        "React",
+        "TypeScript"
+      ],
+      "github": "https://github.com/your-username/examguard-ai",
+      "demo": "#",
+      "tint": "#ff7b5c",
+      "soft": "linear-gradient(140deg,#dfe5ff 0%,#b9c6ff 100%)"
+    },
+    {
+      "id": "taskagent",
+      "stack": [
+        "Python",
+        "LLM APIs",
+        "Tool calling",
+        "FastAPI",
+        "PostgreSQL"
+      ],
+      "github": "https://github.com/your-username/ai-task-agent",
+      "demo": "#",
+      "tint": "#2b50ff",
+      "soft": "linear-gradient(140deg,#ffe9da 0%,#ffc9a8 100%)"
+    }
+  ],
+  "stack": [
+    {
+      "id": "languages",
+      "items": [
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Java",
+        "C#",
+        "SQL"
+      ]
+    },
+    {
+      "id": "frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "Tailwind CSS",
+        "Motion",
+        "GSAP",
+        "HTML & CSS"
+      ]
+    },
+    {
+      "id": "backend",
+      "items": [
+        "Node.js",
+        "FastAPI",
+        "REST APIs",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis"
+      ]
+    },
+    {
+      "id": "ai",
+      "items": [
+        "LLM APIs",
+        "AI Agents",
+        "Tool calling",
+        "RAG",
+        "LangChain",
+        "OpenCV"
+      ]
+    },
+    {
+      "id": "tools",
+      "items": [
+        "Git",
+        "Docker",
+        "Linux",
+        "Vercel",
+        "Postman",
+        "CI/CD"
+      ]
+    }
+  ],
+  "i18n": {
+    "tr": {
+      "meta": {
+        "title": "Mohammad Elham Mossini · Yazılım Mühendisi & AI Agent Geliştirici",
+        "description": "OSTİM Teknik Üniversitesi yazılım mühendisliği öğrencisi ve PlusClouds'ta AI Agent geliştirme stajyeri. Bilvera Software'in kurucusu. AI agent'lar, akıllı sistemler ve modern web uygulamaları geliştiriyorum."
+      },
+      "nav": {
+        "about": "Hakkımda",
+        "experience": "Yolculuğum",
+        "work": "Projeler",
+        "stack": "Teknolojiler",
+        "contact": "İletişim",
+        "menu": "Menüyü aç",
+        "close": "Menüyü kapat",
+        "switchTo": "Dili İngilizce'ye çevir",
+        "skip": "İçeriğe geç"
+      },
+      "hero": {
+        "eyebrow": "Yazılım Mühendisliği Öğrencisi · AI Agent Geliştirici",
+        "titleLines": [
+          "Akıllı dijital",
+          "deneyimler",
+          "inşa ediyorum."
+        ],
+        "accentLine": 0,
+        "subtitle": "AI agent'lar, akıllı sistemler ve modern web uygulamalarına odaklanan bir yazılım mühendisiyim.",
+        "role": "AI Agent Geliştirme Stajyeri, PlusClouds",
+        "location": "Ankara, Türkiye",
+        "ctaWork": "Projelerimi keşfet",
+        "ctaContact": "İletişime geç",
+        "scroll": "Kaydır",
+        "hello": "Merhaba, ben",
+        "status": "Yeni projelere açığım"
+      },
+      "about": {
+        "label": "Hakkımda",
+        "lead": "Fikirleri, gerçekten işe yarayan",
+        "leadAccent": "akıllı ürünlere dönüştürüyorum.",
+        "paragraphs": [
+          "OSTİM Teknik Üniversitesi'nde yazılım mühendisliği okuyorum. Beni en çok heyecanlandıran şey, kâğıt üzerindeki bir fikrin insanların her gün kullandığı bir ürüne dönüştüğü an.",
+          "Şu anda PlusClouds'ta AI Agent geliştirme stajyeri olarak çalışıyorum. Büyük dil modellerini gerçek iş akışlarına bağlıyor, araç kullanabilen agent'lar tasarlıyor ve farklı modellerle deneyler yapıyorum.",
+          "Ayrıca kendi yazılım şirketim Bilvera Software'in kurucusuyum. İşletmelere yazılım çözümleri ve web geliştirme hizmeti sunuyoruz.",
+          "Yapay zekâyı bir gösteri unsuru olarak değil, sağlam bir yazılım mimarisinin parçası olarak görüyorum: ölçeklenebilir, anlaşılır ve uzun ömürlü SaaS ürünleri."
+        ],
+        "languagesLabel": "Diller",
+        "languages": [
+          "Farsça",
+          "Türkçe",
+          "İngilizce",
+          "Peştuca"
+        ],
+        "facts": [
+          {
+            "k": "Şu anda",
+            "v": "AI Agent Geliştirme Stajyeri, PlusClouds"
+          },
+          {
+            "k": "Eğitim",
+            "v": "OSTİM Teknik Üniversitesi, Yazılım Mühendisliği"
+          },
+          {
+            "k": "Odak",
+            "v": "AI agent'lar, full-stack geliştirme, yazılım mimarisi, SaaS"
+          },
+          {
+            "k": "Girişim",
+            "v": "Bilvera Software, kurucu"
+          }
+        ]
+      },
+      "experience": {
+        "label": "Yolculuğum",
+        "title": "Üniversiteden gerçek ürünlere uzanan bir yol.",
+        "current": "Şu anda",
+        "ongoing": "Devam ediyor",
+        "types": {
+          "education": "Eğitim",
+          "work": "Deneyim",
+          "company": "Girişim",
+          "project": "Proje"
+        },
+        "journey": [
+          {
+            "type": "education",
+            "period": "20XX – Devam ediyor",
+            "title": "Yazılım Mühendisliği",
+            "org": "OSTİM Teknik Üniversitesi",
+            "body": "Yazılım mühendisliği okuyorum. Derslerin yanında öğrendiklerimi kendi projelerimde hemen uygulamaya koyuyorum."
+          },
+          {
+            "type": "project",
+            "period": "20XX",
+            "title": "ExamGuard AI",
+            "org": "Yapay zekâ destekli sınav gözetimi",
+            "body": "Çevrim içi sınavlarda şüpheli davranışları gerçek zamanlı tespit eden ve gözetmenlere açıklanabilir uyarılar sunan bir platform."
+          },
+          {
+            "type": "project",
+            "period": "20XX",
+            "title": "AI Task Agent",
+            "org": "LLM tabanlı görev asistanı",
+            "body": "Doğal dille verilen istekleri anlayan, görevleri oluşturup önceliklendiren ve tool calling ile gerçek araçları kullanan bir asistan."
+          },
+          {
+            "type": "company",
+            "period": "20XX – Devam ediyor",
+            "title": "Kurucu",
+            "org": "Bilvera Software",
+            "body": "Kendi yazılım şirketim. Bilvera Software ile işletmelere yazılım çözümleri ve web geliştirme hizmeti sunuyoruz."
+          },
+          {
+            "type": "work",
+            "period": "Devam ediyor",
+            "title": "AI Agent Geliştirme Stajyeri",
+            "org": "PlusClouds",
+            "body": "Dil modellerini, harici servisleri ve otomasyonu bir araya getiren agent'lar geliştiriyorum. Amacım, tekrar eden işleri kendi başına yürütebilen güvenilir sistemler kurmak."
+          }
+        ],
+        "focusTitle": "Odaklandığım konular",
+        "focus": [
+          {
+            "title": "AI agent geliştirme",
+            "body": "Görevi planlayan, araç çağıran ve sonucu doğrulayan agent'lar tasarlamak."
+          },
+          {
+            "title": "LLM entegrasyonları",
+            "body": "Büyük dil modellerini ürünlere ve iç süreçlere güvenli biçimde bağlamak."
+          },
+          {
+            "title": "API entegrasyonları",
+            "body": "Agent’ların harici servislerle konuşabilmesi için sağlam API katmanları kurmak."
+          },
+          {
+            "title": "Model deneyleri",
+            "body": "Farklı modelleri ve prompt stratejilerini kalite, hız ve maliyet açısından karşılaştırmak."
+          },
+          {
+            "title": "Otomasyon ve akıllı iş akışları",
+            "body": "Elle yapılan tekrar eden işleri uçtan uca otomatik akışlara dönüştürmek."
+          }
+        ]
+      },
+      "work": {
+        "label": "Seçili projeler",
+        "title": "Üzerinde çalıştığım işler",
+        "hint": "Keşfetmek için kaydırmaya devam et",
+        "github": "GitHub",
+        "demo": "Canlı demo",
+        "more": "Daha fazlası yolda.",
+        "moreBody": "Yeni projeler yakında burada olacak. O zamana kadar GitHub’a göz atabilirsin.",
+        "items": {
+          "examguard": {
+            "name": "ExamGuard AI",
+            "kind": "Yapay zekâ destekli sınav gözetimi",
+            "description": "Çevrim içi sınavlarda şüpheli davranışları gerçek zamanlı tespit eden, gözetmenlere net ve açıklanabilir uyarılar sunan bir sınav izleme platformu."
+          },
+          "taskagent": {
+            "name": "AI Task Agent",
+            "kind": "LLM tabanlı görev asistanı",
+            "description": "Doğal dille verilen istekleri anlayan; görev oluşturan, önceliklendiren ve güncelleyen, bunu yaparken tool calling ile gerçek araçları kullanan bir yapay zekâ asistanı."
+          }
+        }
+      },
+      "stack": {
+        "label": "Teknolojiler",
+        "title": "Her gün kullandığım araçlar",
+        "groups": {
+          "languages": "Programlama dilleri",
+          "frontend": "Frontend geliştirme",
+          "backend": "Backend geliştirme",
+          "ai": "Yapay zekâ ve makine öğrenmesi",
+          "tools": "Araçlar ve altyapı"
+        }
+      },
+      "contact": {
+        "label": "İletişim",
+        "titleA": "Aklında bir fikir mi var?",
+        "titleB": "Birlikte anlamlı bir şey inşa edelim.",
+        "body": "Staj, iş birliği ya da sadece bir fikir üzerine sohbet etmek için yazabilirsin. Genellikle bir iki gün içinde dönüş yapıyorum.",
+        "cta": "Bana yaz",
+        "copy": "E-postayı kopyala",
+        "copied": "Kopyalandı",
+        "email": "E-posta",
+        "footer": "Tüm hakları saklıdır.",
+        "top": "Başa dön"
+      }
+    },
+    "en": {
+      "meta": {
+        "title": "Mohammad Elham Mossini · Software Engineer & AI Agent Developer",
+        "description": "Software engineering student at OSTIM Technical University and AI Agent Development Intern at PlusClouds and founder of Bilvera Software, building AI agents, intelligent systems and modern web applications."
+      },
+      "nav": {
+        "about": "About",
+        "experience": "Journey",
+        "work": "Work",
+        "stack": "Stack",
+        "contact": "Contact",
+        "menu": "Open menu",
+        "close": "Close menu",
+        "switchTo": "Switch language to Turkish",
+        "skip": "Skip to content"
+      },
+      "hero": {
+        "eyebrow": "Software Engineering Student · AI Agent Developer",
+        "titleLines": [
+          "Building",
+          "Intelligent Digital",
+          "Experiences."
+        ],
+        "accentLine": 1,
+        "subtitle": "Software Engineer focused on AI Agents, intelligent systems, and modern web applications.",
+        "role": "AI Agent Development Intern, PlusClouds",
+        "location": "Ankara, Türkiye",
+        "ctaWork": "Explore My Work",
+        "ctaContact": "Get In Touch",
+        "scroll": "Scroll",
+        "hello": "Hi, I’m",
+        "status": "Open to new projects"
+      },
+      "about": {
+        "label": "About",
+        "lead": "I turn ideas into intelligent products",
+        "leadAccent": "that actually get used.",
+        "paragraphs": [
+          "I study Software Engineering at OSTIM Technical University. What excites me most is the moment an idea on paper becomes a product people rely on every day.",
+          "I currently work as an AI Agent Development Intern at PlusClouds, connecting large language models to real workflows, designing agents that can use tools, and experimenting with different models.",
+          "I’m also the founder of my own software company, Bilvera Software, where we provide businesses with software solutions and web development.",
+          "I see AI not as a gimmick but as one part of solid software architecture: SaaS products that scale, stay understandable, and are built to last."
+        ],
+        "languagesLabel": "Languages",
+        "languages": [
+          "Persian",
+          "Turkish",
+          "English",
+          "Pashto"
+        ],
+        "facts": [
+          {
+            "k": "Currently",
+            "v": "AI Agent Development Intern, PlusClouds"
+          },
+          {
+            "k": "Education",
+            "v": "OSTIM Technical University, Software Engineering"
+          },
+          {
+            "k": "Focus",
+            "v": "AI agents, full-stack development, software architecture, SaaS"
+          },
+          {
+            "k": "Company",
+            "v": "Bilvera Software, founder"
+          }
+        ]
+      },
+      "experience": {
+        "label": "My journey",
+        "title": "From university to real products.",
+        "current": "Now",
+        "ongoing": "Present",
+        "types": {
+          "education": "Education",
+          "work": "Experience",
+          "company": "Company",
+          "project": "Project"
+        },
+        "journey": [
+          {
+            "type": "education",
+            "period": "20XX – Present",
+            "title": "Software Engineering",
+            "org": "OSTIM Technical University",
+            "body": "I study Software Engineering, and alongside my classes I put what I learn straight into my own projects."
+          },
+          {
+            "type": "project",
+            "period": "20XX",
+            "title": "ExamGuard AI",
+            "org": "AI-powered exam monitoring",
+            "body": "A platform that detects suspicious behaviour in online exams in real time and gives proctors clear, explainable alerts."
+          },
+          {
+            "type": "project",
+            "period": "20XX",
+            "title": "AI Task Agent",
+            "org": "LLM-powered task assistant",
+            "body": "An assistant that understands plain-language requests, creates and prioritises tasks, and uses tool calling to work with real tools."
+          },
+          {
+            "type": "company",
+            "period": "20XX – Present",
+            "title": "Founder",
+            "org": "Bilvera Software",
+            "body": "My own software company. At Bilvera Software we provide businesses with software solutions and web development."
+          },
+          {
+            "type": "work",
+            "period": "Present",
+            "title": "AI Agent Development Intern",
+            "org": "PlusClouds",
+            "body": "I build agents that bring together language models, external services and automation. The goal is dependable systems that can run repetitive work on their own."
+          }
+        ],
+        "focusTitle": "What I focus on",
+        "focus": [
+          {
+            "title": "AI agent development",
+            "body": "Designing agents that plan a task, call tools and verify the result."
+          },
+          {
+            "title": "LLM integrations",
+            "body": "Connecting large language models to products and internal processes, safely."
+          },
+          {
+            "title": "API integrations",
+            "body": "Building solid API layers so agents can talk to external services."
+          },
+          {
+            "title": "Model experimentation",
+            "body": "Comparing models and prompting strategies on quality, speed and cost."
+          },
+          {
+            "title": "Automation & intelligent workflows",
+            "body": "Turning repetitive manual work into end-to-end automated flows."
+          }
+        ]
+      },
+      "work": {
+        "label": "Selected work",
+        "title": "Things I’ve been building",
+        "hint": "Keep scrolling to explore",
+        "github": "GitHub",
+        "demo": "Live demo",
+        "more": "More on the way.",
+        "moreBody": "New projects will land here soon. Until then, have a look at my GitHub.",
+        "items": {
+          "examguard": {
+            "name": "ExamGuard AI",
+            "kind": "AI-powered exam monitoring",
+            "description": "An examination monitoring platform that detects suspicious behaviour in online exams in real time and gives proctors clear, explainable alerts."
+          },
+          "taskagent": {
+            "name": "AI Task Agent",
+            "kind": "LLM-powered task assistant",
+            "description": "An AI assistant that understands plain-language requests and creates, prioritises and updates tasks, using tool calling to work with real tools."
+          }
+        }
+      },
+      "stack": {
+        "label": "Stack",
+        "title": "Tools I reach for every day",
+        "groups": {
+          "languages": "Programming languages",
+          "frontend": "Frontend development",
+          "backend": "Backend development",
+          "ai": "AI & machine learning",
+          "tools": "Tools & infrastructure"
+        }
+      },
+      "contact": {
+        "label": "Contact",
+        "titleA": "Have an idea?",
+        "titleB": "Let’s build something meaningful.",
+        "body": "Reach out about an internship, a collaboration, or just to talk through an idea. I usually reply within a day or two.",
+        "cta": "Say hello",
+        "copy": "Copy email",
+        "copied": "Copied",
+        "email": "Email",
+        "footer": "All rights reserved.",
+        "top": "Back to top"
+      }
+    }
+  }
+}

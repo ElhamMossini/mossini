@@ -1,0 +1,29 @@
+# Dependencies and builds
+node_modules/
+dist/
+*.tsbuildinfo
+backend/app/static/admin/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Local data (SQLite database, uploads)
+backend/data/
+*.db
+*.sqlite3
+
+# Secrets: never commit real .env files (.env.example is safe)
+.env
+.env.local
+.env.*.local
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+.vercel
