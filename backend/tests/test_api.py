@@ -38,7 +38,7 @@ def test_edit_site_and_texts(admin):
     assert admin.put("/api/admin/site", json={"name": "E", "shortName": "E", "email": "x", "github": "javascript:alert(1)"}).status_code == 422
 
     tr = admin.get("/api/admin/texts/tr").json()
-    tr["hero"]["subtitle"] = "Yeni alt başlık"
+    tr["hero"]["intro"] = "Yeni tanıtım"
     n = len(tr["about"]["paragraphs"])
     tr["about"]["paragraphs"].append("Yeni paragraf")
     assert admin.put("/api/admin/texts/tr", json=tr).status_code == 200
@@ -49,7 +49,7 @@ def test_edit_site_and_texts(admin):
     c = admin.get("/api/content").json()
     assert c["site"]["github"] == "https://github.com/me"
     assert c["site"]["linkedin"] is None
-    assert c["i18n"]["tr"]["hero"]["subtitle"] == "Yeni alt başlık"
+    assert c["i18n"]["tr"]["hero"]["intro"] == "Yeni tanıtım"
     assert len(c["i18n"]["tr"]["about"]["paragraphs"]) == n + 1
 
 
@@ -152,3 +152,17 @@ def test_admin_redirect_is_relative(client):
         r = client.get(path, follow_redirects=False)
         assert r.status_code in (302, 307)
         assert r.headers["location"] == "/admin/"
+
+
+def test_hero_intro_replaces_old_subtitle(admin):
+    """A database seeded by an older version gets the new intro and no longer shows the old subtitle."""
+    from app.content import put_setting
+    from app.db import SessionLocal
+
+    with SessionLocal() as db:
+        put_setting(db, "texts_tr", {"hero": {"title": "x", "subtitle": "eski alt başlık"}})
+        db.commit()
+    hero = admin.get("/api/content").json()["i18n"]["tr"]["hero"]
+    assert "subtitle" not in hero
+    assert "OSTİM" in hero["intro"]
+    assert "subtitle" not in admin.get("/api/admin/texts/tr").json()["hero"]

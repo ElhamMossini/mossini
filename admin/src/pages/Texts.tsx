@@ -20,7 +20,7 @@ const SECTIONS: { key: string; label: string; hint: string }[] = [
 
 const LABELS: Record<string, string> = {
   title: 'Başlık', description: 'Açıklama', eyebrow: 'Üst satır', titleLines: 'Başlık satırları', accentLine: 'Mavi vurgulu satır (0 = ilk satır)',
-  subtitle: 'Alt başlık', role: 'Rol', location: 'Konum', ctaWork: 'Projeler butonu', ctaContact: 'İletişim butonu', scroll: 'Kaydır yazısı',
+  intro: 'Tanıtım ("Selamlama + adın" satırından sonra gelen cümle)', role: 'Rol', location: 'Konum', ctaWork: 'Projeler butonu', ctaContact: 'İletişim butonu', scroll: 'Kaydır yazısı',
   status: 'Durum rozeti', hello: 'Selamlama', label: 'Bölüm etiketi', lead: 'Giriş cümlesi', leadAccent: 'Giriş cümlesi (vurgulu kısım)',
   paragraphs: 'Paragraflar', languagesLabel: 'Diller başlığı', languages: 'Konuştuğum diller', facts: 'Öne çıkan bilgiler', k: 'Başlık', v: 'Değer', company: 'Şirket', period: 'Dönem', summary: 'Özet',
   focus: 'Odak alanları', body: 'Metin', hint: 'İpucu', github: 'GitHub butonu', demo: 'Demo butonu', more: '"Daha fazlası" başlığı',
@@ -34,7 +34,7 @@ const LABELS: Record<string, string> = {
   live: 'Oturum satırı', alert: 'Uyarı', who: 'Uyarı detayı', ok: 'Durum satırı', ask: 'Kullanıcı mesajı', reply: 'Agent cevabı', tasks: 'Görevler',
   headline: 'Site başlığı', score: 'Skor',
 }
-const LONG = new Set(['description', 'subtitle', 'summary', 'body', 'moreBody', 'paragraphs', 'lead', 'leadAccent', 'reply'])
+const LONG = new Set(['description', 'intro', 'summary', 'body', 'moreBody', 'paragraphs', 'lead', 'leadAccent', 'reply'])
 const HIDDEN = new Set(['items', 'groups'])
 const ITEM_NAMES: Record<string, string> = { titleLines: 'Satır', paragraphs: 'Paragraf', facts: 'Bilgi', languages: 'Dil', focus: 'Odak alanı', journey: 'Adım', tasks: 'Görev' }
 

@@ -118,7 +118,7 @@
           "inşa ediyorum."
         ],
         "accentLine": 0,
-        "subtitle": "AI agent'lar, akıllı sistemler ve modern web uygulamalarına odaklanan bir yazılım mühendisiyim.",
+        "intro": "OSTİM Teknik Üniversitesi'nde 2. sınıf yazılım mühendisliği öğrencisiyim. PlusClouds'ta AI agent'lar geliştiriyorum ve Bilvera Software'in kurucusuyum.",
         "role": "AI Agent Geliştirme Stajyeri, PlusClouds",
         "location": "Ankara, Türkiye",
         "ctaWork": "Projelerimi keşfet",
@@ -304,7 +304,7 @@
           "Experiences."
         ],
         "accentLine": 1,
-        "subtitle": "Software Engineer focused on AI Agents, intelligent systems, and modern web applications.",
+        "intro": "I'm a second-year Software Engineering student at OSTİM Technical University. I build AI agents at PlusClouds and I'm the founder of Bilvera Software.",
         "role": "AI Agent Development Intern, PlusClouds",
         "location": "Ankara, Türkiye",
         "ctaWork": "Explore My Work",

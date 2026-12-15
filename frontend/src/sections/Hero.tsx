@@ -130,9 +130,9 @@ export function Hero() {
             initial={reduce ? { opacity: 0 } : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.75, ease: easeOutExpo }}
-            className="mx-auto mt-7 max-w-[560px] text-[18px] leading-relaxed text-mute sm:text-[20px]"
+            className="mx-auto mt-7 max-w-[640px] text-[18px] leading-relaxed text-mute sm:text-[20px]"
           >
-            {t.hero.subtitle}
+            <strong className="font-bold text-ink">{t.hero.hello} {site.name}.</strong> {t.hero.intro}
           </motion.p>
           <motion.div
             initial={reduce ? { opacity: 0 } : { opacity: 0, y: 16 }}

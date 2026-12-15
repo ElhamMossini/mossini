@@ -41,12 +41,20 @@ def _fill_missing(defaults, stored):
     return stored
 
 
+# Keys an older site version used and the current one no longer shows; hidden so the panel doesn't list dead fields.
+OBSOLETE_KEYS = {"hero": ("subtitle",)}
+
+
 def get_texts(db: Session, lang: str) -> dict:
     """Stored texts for a language, completed with any keys the built-in seed has and the database lacks."""
     seed = json.loads(SEED_FILE.read_text(encoding="utf-8"))["i18n"].get(lang, {})
     seed.get("work", {}).pop("items", None)
     seed.get("stack", {}).pop("groups", None)
-    return _fill_missing(seed, get_setting(db, f"texts_{lang}"))
+    texts = _fill_missing(seed, get_setting(db, f"texts_{lang}"))
+    for section, keys in OBSOLETE_KEYS.items():
+        if isinstance(texts.get(section), dict):
+            texts[section] = {k: v for k, v in texts[section].items() if k not in keys}
+    return texts
 
 
 def build_public_content(db: Session) -> dict:

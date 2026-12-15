@@ -21,7 +21,7 @@ export const en: Dictionary = {
     eyebrow: 'Software Engineering Student · AI Agent Developer',
     titleLines: ['Building', 'Intelligent Digital', 'Experiences.'],
     accentLine: 1,
-    subtitle: 'Software Engineer focused on AI Agents, intelligent systems, and modern web applications.',
+    intro: "I'm a second-year Software Engineering student at OSTİM Technical University. I build AI agents at PlusClouds and I'm the founder of Bilvera Software.",
     role: 'AI Agent Development Intern, PlusClouds',
     location: 'Ankara, Türkiye',
     ctaWork: 'Explore My Work',

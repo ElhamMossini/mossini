@@ -21,8 +21,8 @@ export const tr: Dictionary = {
     eyebrow: 'Yazılım Mühendisliği Öğrencisi · AI Agent Geliştirici',
     titleLines: ['Akıllı dijital', 'deneyimler', 'inşa ediyorum.'],
     accentLine: 0,
-    subtitle:
-      "AI agent'lar, akıllı sistemler ve modern web uygulamalarına odaklanan bir yazılım mühendisiyim.",
+    intro:
+      "OSTİM Teknik Üniversitesi'nde 2. sınıf yazılım mühendisliği öğrencisiyim. PlusClouds'ta AI agent'lar geliştiriyorum ve Bilvera Software'in kurucusuyum.",
     role: 'AI Agent Geliştirme Stajyeri, PlusClouds',
     location: 'Ankara, Türkiye',
     ctaWork: 'Projelerimi keşfet',

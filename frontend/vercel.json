@@ -5,6 +5,7 @@
   ],
   "rewrites": [
     { "source": "/api/:path*", "destination": "https://mossini-api.onrender.com/api/:path*" },
-    { "source": "/admin/:path*", "destination": "https://mossini-api.onrender.com/admin/:path*" }
+    { "source": "/admin/", "destination": "https://mossini-api.onrender.com/admin/" },
+    { "source": "/admin/:path+", "destination": "https://mossini-api.onrender.com/admin/:path+" }
   ]
 }

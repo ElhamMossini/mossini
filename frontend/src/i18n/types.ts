@@ -10,7 +10,8 @@ export interface Dictionary {
     titleLines: string[]
     /** Index of the line set in the serif italic accent */
     accentLine: number
-    subtitle: string
+    /** Short introduction shown under the headline, after "{hello} {name}." */
+    intro: string
     role: string
     location: string
     ctaWork: string
