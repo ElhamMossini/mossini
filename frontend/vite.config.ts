@@ -7,8 +7,15 @@ import tailwindcss from '@tailwindcss/vite'
 const backend = 'http://127.0.0.1:8000'
 
 export default defineConfig({
-  base: './',
+  // Absolute paths so assets also load on the 404 page at any depth (e.g. /a/b/c).
+  base: '/',
   plugins: [react(), tailwindcss()],
+  build: {
+    rollupOptions: {
+      // 404.html: Vercel shows it (with status 404) for every address that does not exist.
+      input: { main: 'index.html', notfound: '404.html' },
+    },
+  },
   server: { proxy: { '/api': backend, '/admin': backend } },
   preview: { proxy: { '/api': backend, '/admin': backend } },
 })
